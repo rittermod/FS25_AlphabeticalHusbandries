@@ -3,7 +3,6 @@
 -- Author: Ritter
 
 local modDirectory = g_currentModDirectory
-local modName = g_currentModName
 
 -- =============================================================================
 -- SOURCE SCRIPTS
@@ -11,7 +10,13 @@ local modName = g_currentModName
 
 source(modDirectory .. "scripts/rmlib/RmLogging.lua")
 local Log = RmLogging.getLogger("AlphabeticalHusbandries")
-Log:setLevel(RmLogging.LOG_LEVEL.DEBUG)
+
+source(modDirectory .. "scripts/rmlib/RmVersion.lua")
+local Ver = RmVersion.forMod(g_currentModName, Log)
+Log:info("Build: %s", Ver:describe())
+-- DEBUG unless this is a released stable version (>= 1.0.0.0 with no -dev suffix).
+Ver:applyBuildLogLevel()
+-- Log:setLevel(RmLogging.LOG_LEVEL.DEBUG) -- Manual override of log level
 
 source(modDirectory .. "scripts/RmSettings.lua")
 source(modDirectory .. "scripts/RmAlphabeticalHusbandries.lua")
@@ -30,5 +35,3 @@ end
 -- =============================================================================
 
 addModEventListener(RmAlphabeticalHusbandries)
-
-Log:info("Alphabetical Husbandries loaded (v%s)", g_modManager:getModByName(modName).version)
