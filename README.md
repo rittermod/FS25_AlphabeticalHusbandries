@@ -6,6 +6,7 @@ Tired of hunting through your husbandries to find the right animals? This mod so
 
 - **Alphabetical Sorting:** Automatically sorts husbandries by the names you have given them
 - **Hide Empty Husbandries:** Optionally hide husbandries with no animals - useful on maps with many calf huts or seasonal husbandries. Toggle in Game Settings.
+- **Multiplayer Support:** Works in multiplayer - each player chooses their own hide-empty setting
 - **No Configuration Required:** Sorting works automatically - just install and enjoy
 
 ## Installation
