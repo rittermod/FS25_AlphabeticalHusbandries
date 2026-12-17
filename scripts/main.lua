@@ -22,15 +22,6 @@ source(modDirectory .. "scripts/RmSettings.lua")
 source(modDirectory .. "scripts/RmAlphabeticalHusbandries.lua")
 
 -- =============================================================================
--- TESTING (conditional - tests excluded from release builds)
--- =============================================================================
-
-local testRunnerPath = modDirectory .. "scripts/tests/RmTestRunner.lua"
-if fileExists(testRunnerPath) then
-    source(testRunnerPath)
-end
-
--- =============================================================================
 -- LIFECYCLE
 -- =============================================================================
 
