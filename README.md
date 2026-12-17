@@ -1,36 +1,20 @@
+[![Download Latest Release](https://img.shields.io/badge/Download-Latest_Release-orange?style=for-the-badge&logo=github)](https://github.com/rittermod/FS25_AlphabeticalHusbandries/releases/latest/download/FS25_AlphabeticalHusbandries.zip)
+
 # Alphabetical Husbandries
 
-Tired of hunting through your husbandries to find the right animals? This mod sorts your husbandries alphabetically in the Animals menu for easier management and navigation.
+Sorts your husbandries alphabetically in the Animals menu, so you find the right animals faster.
+
+Tired of hunting through your husbandries for the right animals? Alphabetical Husbandries sorts them by name every time you open the Animals menu, so new and renamed husbandries land in their place, and an optional setting hides the ones with no animals.
 
 ## Features
 
-- **Alphabetical Sorting:** Automatically sorts husbandries by the names you have given them
-- **Hide Empty Husbandries:** Optionally hide husbandries with no animals - useful on maps with many calf huts or seasonal husbandries. Toggle in Game Settings.
-- **Multiplayer Support:** Works in multiplayer - each player chooses their own hide-empty setting
-- **No Configuration Required:** Sorting works automatically - just install and enjoy
-
-## Installation
-
-### From GitHub Releases
-1. Download the latest release from [Releases](https://github.com/rittermod/FS25_AlphabeticalHusbandries/releases)
-2. Place the `.zip` file in your mods folder:
-   - **Windows**: `%USERPROFILE%\Documents\My Games\FarmingSimulator2025\mods\`
-   - **macOS**: `~/Library/Application Support/FarmingSimulator2025/mods/`
-3. Enable the mod in-game
-
-## Usage
-
-1. Install the mod
-2. Open the Animals menu - husbandries are sorted alphabetically automatically
-3. To hide empty husbandries: open Game Settings and enable "Hide empty husbandries"
+- Sorts husbandries alphabetically by name, upper and lower case together, with no configuration needed
+- Optional "Hide empty husbandries" setting in Game Settings: hides husbandries with no animals, useful on maps with many calf huts or seasonal husbandries
+- Works in multiplayer, and the hide-empty setting changes only your own Animals menu
 
 ## Changelog
 
 See [CHANGELOG.md](CHANGELOG.md) for version history.
-
-## Credits
-
-- **Author**: [Ritter](https://github.com/rittermod)
 
 ## Support
 
